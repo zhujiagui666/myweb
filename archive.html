@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Archive</title>
+  <style>
+    body {
+      background: #232326;
+      color: #e0e0e0;
+      font-family: "微软雅黑", "Arial", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 60px auto 0 auto;
+      padding: 32px;
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 40px;
+      color: #e0e0e0;
+    }
+    .year {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+    .month {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    .post {
+      margin-left: 32px;
+      margin-bottom: 12px;
+    }
+    .post-title {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #fff;
+    }
+    .post-meta {
+      font-size: 0.95rem;
+      color: #aaa;
+      margin-left: 8px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #444;
+      margin: 32px 0;
+    }
+    #particle-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+    }
+    .navbar {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      padding: 30px 60px 0 0;
+      font-size: 20px;
+      font-weight: 500;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 2;
+    }
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .navbar a:hover {
+      background: rgba(78, 77, 77, 0.2);
+      color: #00ff66;
+    }
+    .logo-bar {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      z-index: 9999;
+      pointer-events: auto;
+    }
+    .logo-bar img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    @media (max-width: 600px) {
+      .navbar, .logo-bar { font-size: 16px; padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="particle-container"></div>
+  <div class="logo-bar">
+    <img src="/myweb/images/IMG_5686.JPG" alt="logo" onerror="this.style.display='none'">
+    <span style="font-size: 32px; font-weight: bold;">ZHU</span>
+    <button id="theme-toggle" style="background: none; border: none; cursor: pointer; padding: 0; margin-left: 10px; vertical-align: middle;">
+      <img id="theme-icon" src="/myweb/images/月亮_moon.png" alt="切换主题" style="width: 28px; height: 28px;">
+    </button>
+  </div>
+  <div class="navbar">
+    <a href="/myweb/index.html">首页</a>
+    <a href="/myweb/archive.html">档案</a>
+    <a href="/myweb/gallery.html">画廊</a>
+    <a href="/myweb/who-am-i.html">我是谁</a>
+    <a href="/myweb/class-learning.html">课堂学习</a>  
+  </div>
+  <div class="container">
+    <h1>Archive</h1>
+    <div class="month">December</div>
+    <div class="post">
+      <span class="post-title">简单python图形化程序开发（tkiner、sqlite3）</span>
+      <span class="post-meta">December 20, 2024 · 6 min · Me</span>
+    </div>
+    <div class="year">2024</div>
+    <div class="month">September</div>
+    <div class="post">
+      <span class="post-title">来到广应科了</span>
+      <span class="post-meta">September 1, 2024 · Me</span>
+    </div>
+
+    <hr>
+    <div class="year">2023</div>
+    <div class="month">June</div>
+    <div class="post">
+      <span class="post-title">出成绩了，复读吧</span>
+      <span class="post-meta">June 25, 2023 · Me</span>
+    </div>
+    <div class="month">December</div>
+    <div class="post">
+      <span class="post-title">折腾</span>
+      <span class="post-meta">December 14, 2023 · 1 min · Me</span>
+    </div>
+    <div class="month">November</div>
+    <div class="post">
+      <span class="post-title">高三的重要时期</span>
+      <span class="post-meta">November 13, 2023 · 1 min · Me</span>
+    </div>
+    <hr>
+    <div class="year">2022</div>
+    <div class="month">April</div>
+    <div class="post">
+      <span class="post-title">高中笔记（数列、立体几何、排列组合）</span>
+      <span class="post-meta">April 2, 2022 · 3 min · Me</span>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="/myweb/index.js"></script>
+</body>
+</html>

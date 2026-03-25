@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class-learning</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+
+        div {
+            display: flex;
+        }
+
+        p {
+            user-select: none;
+        }
+
+        body {
+            width: 100%;
+            background-color: #232326;
+        }
+
+        .empty {
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 80rem;
+            margin: 10rem 0;
+            background-color: #f7f7f7;
+            font-family: impact;
+            font-size: 5rem;
+            color: #232326;
+        }
+
+        .wapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .container {
+            position: sticky;
+            top: 0;
+            align-items: center;
+            width: 100%;
+            height: 100vh;
+            background-color: #00ff1e;
+            overflow: hidden;
+        }
+
+        .cardsbox_card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 60rem;
+            height: 40rem;
+            background-color: #2d2d31;
+            margin-right: 20rem;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+            font-family: '微软雅黑', 'Arial', sans-serif;
+            font-size: 1.2rem;
+            color: #fff;
+            flex-shrink: 0;
+            transition: box-shadow 0.2s;
+        }
+        .cardsbox_card:hover {
+            box-shadow: 0 8px 32px rgba(0,0,0,0.22);
+        }
+        .cardsbox_card h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1.2rem;
+            color: #ff6b95;
+        }
+        .cardsbox_card span {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        .logo-bar {
+            position: absolute;
+            top: 20px;
+            left: 40px;
+            display: flex;
+            align-items: center;
+            z-index: 9999;
+            pointer-events: auto;
+        }
+        .logo-bar img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        .logo-bar span {
+            color: #fff;
+        }
+        .navbar {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 30px;
+            padding: 30px 60px 0 0;
+            font-size: 20px;
+            font-weight: 500;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background: #232326;
+        }
+        .navbar a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 6px;
+            transition: background 0.2s, color 0.2s;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .navbar a:hover {
+            background: rgba(78, 77, 77, 0.2);
+            color: #00ff1e;
+        }
+        @media (max-width: 600px) {
+            .navbar, .logo-bar { font-size: 16px; padding: 10px; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="logo-bar">
+        <img src="/myweb/images/IMG_5686.JPG" alt="logo" onerror="this.style.display='none'">
+        <span style="font-size: 32px; font-weight: bold;">ZHU</span>
+    </div>
+    <div class="navbar">
+        <a href="/myweb/index.html">首页</a>
+        <a href="/myweb/archive.html">档案</a>
+        <a href="/myweb/gallery.html">画廊</a>
+        <a href="/myweb/who-am-i.html">我是谁</a>
+        <a href="/myweb/class-learning.html">课堂学习</a>
+    </div>
+    <div class="empty">关于我在广州应用科技学到的东西</div>
+    <div class="empty">让我们一起来看看</div>
+    <div class="wapper">
+        <div class="container">
+            <div class="cardsbox">
+                <div class="cardsbox_card">
+                  <h2>Python 基础</h2>
+                  <span>掌握Python基础语法，熟悉面向对象编程，了解常用数据结构和算法。</span>
+                  <span>关键词：基础语法、面向对象、数据结构、文件操作</span>
+                </div>
+                <div class="cardsbox_card">
+                  <h2>Java 基础</h2>
+                  <span>了解Java基础语法，熟悉面向对象编程概念和常用类库。</span>
+                  <span>关键词：基础语法、面向对象、集合框架、异常处理</span>
+                </div>
+                <div class="cardsbox_card">
+                  <h2>Web前端</h2>
+                  <span>熟练掌握HTML、CSS、JavaScript等前端技术，了解响应式设计和前端框架。</span>
+                  <span>关键词：HTML5、CSS3、JavaScript、响应式设计、前端框架</span>
+                </div>
+                <div class="cardsbox_card">
+                  <h2>线性代数 理论与应用</h2>
+                  <span>掌握矩阵运算、特征值分解、奇异值分解等理论，能够应用于数据分析和机器学习。</span>
+                  <span>关键词：矩阵分析、向量空间、数值计算、PCA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="empty">目前为止，只学习了这些课程</div>
+    <div class="empty">朱の博客</div>
+</body>
+<script>
+    const lenis = new Lenis({
+        duration: 1,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        smoothWheel: true,
+        autoRaf: true,
+    });
+    const scrollbox = {
+        wapper: document.querySelector(".wapper"),
+        cardsbox: document.querySelector(".cardsbox"),
+        distance: 0,
+        if_leave: false,
+        init() {
+            this.resize();
+            window.addEventListener("resize", this.resize.bind(this));
+            this.create_scrolltrigger();
+        },
+        create_scrolltrigger() {
+            ScrollTrigger.create({
+                trigger: this.wapper,
+                start: "top top",
+                end: "bottom bottom",
+                onUpdate: (self) => {
+                    this.cardsbox.style.transform = `translateX(-${self.progress * this.distance}px)`;
+                },
+                onLeave: () => {
+                    this.if_leave = true;
+                },
+                onEnterBack: () => {
+                    this.if_leave = false;
+                }
+            });
+        },
+        resize() {
+            this.distance = this.cardsbox.offsetWidth - innerWidth;
+            this.wapper.style.height = `${this.distance}px`;
+            if (this.if_leave) this.cardsbox.style.transform = `translateX(-${this.distance}px)`;
+        }
+    };
+    scrollbox.init();
+</script>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Who am I</title>
+  <style>
+    body {
+      background: #232326;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .svg-line {
+      margin: 20px 0;
+      width: 90vw;
+      max-width: 900px;
+      text-align: center;
+    }
+    svg {
+      width: 100%;
+      height: 80px;
+      display: block;
+      margin: 0 auto;
+    }
+    text {
+      font-weight: bold;
+      animation: gradmove 3s linear infinite;
+      /* 可调节动画速度 */
+    }
+    .line1 text { font-size: 60px; }
+    .line2 text { font-size: 36px; }
+    .line3 text { font-size: 22px; font-weight: 400; }
+    @keyframes gradmove {
+      0% { filter: hue-rotate(0deg);}
+      100% { filter: hue-rotate(360deg);}
+    }
+    .logo-bar {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      z-index: 9999;
+      pointer-events: auto;
+    }
+    .logo-bar img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .logo-bar span {
+      color: #fff;
+    }
+    .navbar {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      padding: 30px 60px 0 0;
+      font-size: 20px;
+      font-weight: 500;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 2;
+    }
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .navbar a:hover, .navbar a.active {
+      background: rgba(78, 77, 77, 0.2);
+      color: #00ff66;
+    }
+    .navbar a.active {
+      background: #0a47ff;
+      color: #fff;
+    }
+    @media (max-width: 600px) {
+      .navbar, .logo-bar { font-size: 16px; padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="logo-bar">
+    <img src="myweb/images/IMG_5686.JPG" alt="logo" onerror="this.style.display='none'">
+    <span style="font-size: 32px; font-weight: bold;">ZHU</span>
+  </div>
+  <div class="navbar">
+    <a href="myweb/index.html">首页</a>
+    <a href="myweb/archive.html">档案</a>
+    <a href="myweb/gallery.html">画廊</a>
+    <a href="myweb/who-am-i.html">我是谁</a>
+    <a href="myweb/class-learning.html">课堂学习</a>
+  </div>
+  <div class="svg-line line1">
+    <svg viewBox="0 0 300 80">
+      <defs>
+        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#FF9A8B"/>
+          <stop offset="100%" stop-color="#FF6B95"/>
+        </linearGradient>
+      </defs>
+      <text x="50%" y="50%" text-anchor="middle" dy=".35em" font-family="微软雅黑,Arial,sans-serif" fill="url(#grad1)">DOW</text>
+    </svg>
+  </div>
+  <div class="svg-line line2">
+    <svg viewBox="0 0 700 80">
+      <defs>
+        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#FFD3B6"/>
+          <stop offset="100%" stop-color="#FFAAA5"/>
+        </linearGradient>
+      </defs>
+      <text x="50%" y="50%" text-anchor="middle" dy=".35em" font-family="微软雅黑,Arial,sans-serif" fill="url(#grad2)">一名普通的大学生 博客爱好者</text>
+    </svg>
+  </div>
+  <div class="svg-line line3">
+    <svg viewBox="0 0 1200 60">
+      <defs>
+        <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#A18CD1"/>
+          <stop offset="100%" stop-color="#FBC2EB"/>
+        </linearGradient>
+      </defs>
+      <text x="50%" y="50%" text-anchor="middle" dy=".35em" font-family="微软雅黑,Arial,sans-serif" fill="url(#grad3)" font-weight="400">
+        contact无效,想与我取得联系麻烦请发送邮件至3344536595@qq.com
+      </text>
+    </svg>
+  </div>
+</body>
+</html>
+
+

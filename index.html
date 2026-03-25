@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <title>朱の博客</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: "微软雅黑", "Arial", sans-serif;
+      background: transparent;
+      box-sizing: border-box;
+    }
+    #particle-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+    }
+    #particle-container canvas {
+      display: block;
+      background: #232326;
+      width: 100vw;
+      height: 100vh;
+    }
+    .main-content {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #222;
+      text-align: center;
+      pointer-events: none;
+    }
+    .main-content button,
+    .main-content a {
+      pointer-events: auto;
+    }
+    .navbar {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      padding: 30px 60px 0 0;
+      font-size: 20px;
+      font-weight: 500;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 2;
+    }
+    .navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .navbar a:hover {
+      background: rgba(78, 77, 77, 0.2);
+      color: #00ff1e;
+    }
+    .logo-bar {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      z-index: 9999;
+      pointer-events: auto;
+    }
+    .logo-bar img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .logo-bar span {
+      color: #fff;
+    }
+    .blog-title {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 30px 0 10px 0;
+      color: #fff;
+    }
+    .blog-desc {
+      font-size: 22px;
+      margin-bottom: 30px;
+      color: #fff;
+    }
+    .icon-links {
+      margin: 20px 0;
+      font-size: 32px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+    .tag-buttons {
+      margin: 30px 0 0 0;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .tag-btn {
+      display: inline-block;
+      background: #ededed;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 28px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background 0.2s;
+      text-decoration: none;
+      color: #222;
+      text-align: center;
+    }
+    .tag-btn:hover {
+      background: #d6d6d6;
+    }
+    .footer {
+      position: absolute;
+      bottom: 18px;
+      width: 100%;
+      text-align: center;
+      color: #888;
+      font-size: 16px;
+      z-index: 2;
+    }
+    @media (max-width: 600px) {
+      .navbar, .logo-bar { font-size: 16px; padding: 10px; }
+      .blog-title { font-size: 32px; }
+      .blog-desc { font-size: 16px; }
+      .icon-links { font-size: 22px; }
+      .tag-buttons button { font-size: 16px; padding: 8px 16px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="particle-container"></div>
+  <div class="logo-bar">
+    <img src="/myweb/images/IMG_5686.JPG" alt="logo" onerror="this.style.display='none'">
+    <span style="font-size: 32px; font-weight: bold;">ZHU</span>
+    <button id="theme-toggle" style="background: none; border: none; cursor: pointer; padding: 0; margin-left: 10px; vertical-align: middle;">
+      <img id="theme-icon" src="/myweb/images/太阳1_sun-one.png" alt="切换主题" style="width: 28px; height: 28px;">
+    </button>
+  </div>
+  <div class="navbar">
+    <a href="/myweb/index.html">首页</a>
+    <a href="/myweb/archive.html">档案</a>
+    <a href="/myweb/gallery.html">画廊</a>
+    <a href="/myweb/who-am-i.html">我是谁</a>
+    <a href="/myweb/class-learning.html">课堂学习</a>
+  </div>
+  <div class="main-content">
+    <div style="margin-top: 80px; color: #ffffff;">你好！</div>
+    <div class="blog-title">朱の博客</div>
+    <div class="blog-desc">Welcome to my  blog! 👋</div>
+    <div class="icon-links">
+      <a href="https://weixin.qq.com/" target="_blank" title="微信">
+        <img src="/myweb/images/微信_wechat.png" alt="微信" style="height:40px;">
+      </a>
+      <a href="https://im.qq.com/" target="_blank" title="QQ">
+        <img src="/myweb/images/QQ_tencent-qq.png" alt="QQ" style="height:40px;">
+      </a>
+      <a href="https://github.com/" target="_blank" title="GitHub">
+        <img src="/myweb/images/github-one_github-one.png" alt="GitHub" style="height:40px;">
+      </a>
+      <a href="https://wx.mail.qq.com/login/loginpage?auth_type=3&login_exception=true&login_errcode=-5214" target="_blank"  title="邮箱">
+        <img src="/myweb/images/接受邮件_accept-email.png" alt="邮箱" style="height:40px;">
+      </a>
+    </div>
+    <div class="tag-buttons">
+      <a href="/myweb/archive.html" class="tag-btn">档案</a> 
+      <a href="/myweb/gallery.html" class="tag-btn">画廊</a>
+      <a href="/myweb/who-am-i.html" class="tag-btn">自我</a>
+      <a href="/myweb/class-learning.html" class="tag-btn">学习</a>
+    
+    </div>
+  </div>
+  <div class="footer">
+    © 2025年本博客由particles.js完成
+  </div>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="/myweb/index.js"></script>
+</body>
+
+</html>

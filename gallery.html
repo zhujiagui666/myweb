@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery</title>
+  <style>
+    body {
+      background: #232326;
+      color: #e0e0e0;
+      font-family: "微软雅黑", "Arial", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .logo-bar {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      z-index: 9999;
+      pointer-events: auto;
+    }
+    .logo-bar img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .logo-bar span {
+      color: #fff;
+    }
+    .navbar {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      padding: 30px 60px 0 0;
+      font-size: 20px;
+      font-weight: 500;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 2;
+    }
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .navbar a:hover, .navbar a.active {
+      background: rgba(78, 77, 77, 0.2);
+      color: #00ff66;
+    }
+    .navbar a.active {
+      background: #0a47ff;
+      color: #fff;
+    }
+    .gallery-container {
+      margin: 60px auto 0 auto;
+      padding: 8px 0 16px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #e0e0e0;
+    }
+    .gallery-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      width: auto;
+    }
+    .gallery-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+    .gallery-row .img-wrapper {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    .row-4 .img-wrapper img { height: 140px; }
+    .row-5 .img-wrapper img { height: 110px; }
+    .row-3 .img-wrapper img { height: 180px; }
+    .row-6 .img-wrapper img { height: 100px; }
+    .img-wide { flex: 2 1 0; }
+    .img-tall img { height: 220px !important; }
+    .img-wrapper img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+      background: #181818;
+      transition: box-shadow 0.2s, transform 0.3s cubic-bezier(0.4,0.2,0.2,1);
+    }
+    .img-wrapper img:hover {
+      box-shadow: 0 4px 16px rgba(0,0,0,0.28);
+      transform: scale(1.12);
+      z-index: 10;
+    }
+    @media (max-width: 600px) {
+      .navbar, .logo-bar { font-size: 16px; padding: 10px; }
+      .gallery-container { padding: 8px; }
+      .gallery-grid img { height: 120px; }
+    }
+    .img-normal { grid-column: span 1; }
+    .img-wide { grid-column: span 3; }
+  </style>
+</head>
+<body>
+  <div class="logo-bar">
+    <img src="/myweb/images/IMG_5686.JPG" alt="logo" onerror="this.style.display='none'">
+    <span style="font-size: 32px; font-weight: bold;">ZHU</span>
+  </div>
+  <div class="navbar">
+    <a href="/myweb/index.html">首页</a>
+    <a href="/myweb/archive.html">档案</a>
+    <a href="/myweb/gallery.html">画廊</a>
+    <a href="/myweb/who-am-i.html">我是谁</a>
+    <a href="/myweb/class-learning.html">课堂学习</a>
+  </div>
+  <div class="gallery-container">
+    <h1>Gallery</h1>
+    <div style="font-size: 1rem; color: #aaa; margin-bottom: 18px;">0 min · Me | Suggest Changes</div>
+    <div class="gallery-grid">
+      <div class="gallery-row row-4">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG01.JPG?imageView2/2/w/400" alt="IMG01" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG02.JPG?imageView2/2/w/400" alt="IMG02" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG03.JPG?imageView2/2/w/400" alt="IMG03" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG04.JPG?imageView2/2/w/400" alt="IMG04" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-5">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG05.JPG?imageView2/2/w/400" alt="IMG05" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG06.JPG?imageView2/2/w/400" alt="IMG06" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG07.JPG?imageView2/2/w/400" alt="IMG07" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG08.JPG?imageView2/2/w/400" alt="IMG08" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG09.JPG?imageView2/2/w/400" alt="IMG09" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-3">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG10.JPG?imageView2/2/w/400" alt="IMG10" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG11.JPG?imageView2/2/w/400" alt="IMG11" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG12.JPG?imageView2/2/w/400" alt="IMG12" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-5">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG13.JPG?imageView2/2/w/400" alt="IMG13" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG14.JPG?imageView2/2/w/400" alt="IMG14" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG15.JPG?imageView2/2/w/400" alt="IMG15" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG16.JPG?imageView2/2/w/400" alt="IMG16" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG17.JPG?imageView2/2/w/400" alt="IMG17" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-3">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG18.JPG?imageView2/2/w/400" alt="IMG18" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG19.JPG?imageView2/2/w/400" alt="IMG19" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG20.JPG?imageView2/2/w/400" alt="IMG20" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-6">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG21.JPG?imageView2/2/w/400" alt="IMG21" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG22.JPG?imageView2/2/w/400" alt="IMG22" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG23.JPG?imageView2/2/w/400" alt="IMG23" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG24.JPG?imageView2/2/w/400" alt="IMG24" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG25.JPG?imageView2/2/w/400" alt="IMG25" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG26.JPG?imageView2/2/w/400" alt="IMG26" loading="lazy"></div>
+      </div>
+      <div class="gallery-row row-5">
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG27.JPG?imageView2/2/w/400" alt="IMG27" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG28.JPG?imageView2/2/w/400" alt="IMG28" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG29.JPG?imageView2/2/w/400" alt="IMG29" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG30.JPG?imageView2/2/w/400" alt="IMG30" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG31.JPG?imageView2/2/w/400" alt="IMG31" loading="lazy"></div>
+        <div class="img-wrapper"><img src="https://qianduanzuoye-1367231896.cos.ap-guangzhou.myqcloud.com/images2/IMG32.JPG?imageView2/2/w/400" alt="IMG32" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>粒子交互测试</title>
+  <style>
+    html, body { height: 100%; margin: 0; padding: 0; }
+    #particle-container {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      z-index: 0;
+    }
+    #particle-container canvas {
+      display: block;
+      background: #222;
+      width: 100vw;
+      height: 100vh;
+    }
+    .main-content {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+      text-align: center;
+      margin-top: 100px;
+      font-size: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div id="particle-container"></div>
+  <div class="main-content">测试内容</div>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS('particle-container', {
+      particles: {
+        number: { value: 80 },
+        color: { value: "#fff" },
+        opacity: { value: 0.7, random: true },
+        size: { value: 3, random: true },
+        line_linked: {
+          enable: true,
+          distance: 150,
+          color: '#fff',
+          opacity: 0.4,
+          width: 1,
+        },
+        move: {
+          enable: true,
+          speed: 6,
+          direction: 'none',
+          straight: false,
+        },
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: 'grab' },
+          onclick: { enable: true, mode: 'push' },
+          resize: true,
+        },
+        modes: {
+          grab: {
+            distance: 300,
+            line_linked: { opacity: 0.8 },
+          },
+          push: { particles_nb: 2 },
+        },
+      },
+      retina_detect: true,
+    });
+  </script>
+</body>
+</html>
